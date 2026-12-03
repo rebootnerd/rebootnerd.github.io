@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>O que ver, ler e colecionar · @rebootnerd</title>
-<meta name="description" content="Livros, filmes e colecionáveis dos vídeos do @rebootnerd, com o link direto da loja.">
-<meta property="og:title" content="O que ver, ler e colecionar · @rebootnerd">
-<meta property="og:description" content="Os produtos dos vídeos do @rebootnerd. O mais novo fica em cima.">
-
+<title>Reboot Nerd · o que ver, ler e colecionar</title>
+<meta name="description" content="Estreias da semana, reviews e os livros, filmes e colecionáveis dos vídeos do @rebootnerd.">
+<meta property="og:title" content="Reboot Nerd · o que ver, ler e colecionar">
+<meta property="og:description" content="Estreias da semana, reviews e os produtos dos vídeos."><meta property="og:image" content="https://rebootnerd.github.io/capas/nao-faras-maquina-a-semelhanca-humana.jpg?v=202612022233">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap" rel="stylesheet">
 <style>
@@ -12,52 +11,64 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--fundo);color:#f1ece4;font:16px/1.45 "DM Sans",system-ui,sans-serif}
 a{color:inherit}
-.topo{background:radial-gradient(120% 90% at 50% 0%,#3a2a08 0%,#1a1308 45%,var(--fundo) 80%);padding:36px 18px 26px;text-align:center}
-.marca{font:13px "Dela Gothic One","Arial Black",Impact,sans-serif;letter-spacing:.18em;color:var(--ouro);opacity:.9}
-h1{font:400 clamp(30px,8vw,52px)/1.02 "Dela Gothic One","Arial Black",Impact,sans-serif;margin:14px auto 12px;max-width:720px;color:#fff}
+.D{font-family:"Dela Gothic One","Arial Black",Impact,sans-serif;font-weight:400}
+.topo{background:radial-gradient(120% 90% at 50% 0%,#3a2a08 0%,#1a1308 45%,var(--fundo) 80%);padding:30px 18px 18px;text-align:center}
+.marca{font-size:13px;letter-spacing:.18em;color:var(--ouro)}
+h1{font-size:clamp(28px,7.5vw,50px);line-height:1.04;margin:12px auto 10px;max-width:720px;color:#fff}
 h1 em{font-style:normal;color:var(--ouro2)}
-.sub{color:#c9bfae;max-width:520px;margin:0 auto 18px}
+.sub{color:#c9bfae;max-width:520px;margin:0 auto 16px}
 .acoes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .acoes a{text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;border:1px solid #4a3f2c;color:var(--creme)}
-.acoes a.clube{background:var(--ouro);color:#1b1200;border-color:var(--ouro)}
-main{max-width:1040px;margin:0 auto;padding:8px 16px 40px}
-.busca{display:block;width:100%;max-width:520px;margin:6px auto 22px;padding:13px 16px;border-radius:12px;border:1px solid var(--linha);
-background:#141210;color:#fff;font:inherit}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+main{max-width:1040px;margin:0 auto;padding:4px 0 30px}
+.faixa{margin:18px 0 8px}
+.faixa h2{font-family:"Dela Gothic One","Arial Black",Impact,sans-serif;font-weight:400;font-size:21px;margin:0 16px 2px;color:#fff}
+.faixa h2 small{font-family:"DM Sans",sans-serif;font-size:13px;color:#9a8f7d;margin-left:6px}
+.dica{color:#9a8f7d;font-size:13px;margin:0 16px 10px}
+.rolo{display:flex;gap:12px;overflow-x:auto;padding:4px 16px 12px;scroll-snap-type:x mandatory}
+.rolo::-webkit-scrollbar{height:6px} .rolo::-webkit-scrollbar-thumb{background:#3a332b;border-radius:3px}
+.est{flex:none;width:150px;scroll-snap-align:start;background:var(--card);border:1px solid var(--linha);border-radius:14px;overflow:hidden}
+.est img,.semcapa.p{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.et{padding:8px 9px 10px} .et b{display:block;font-size:14px;line-height:1.2} .et small{display:block;color:#9a8f7d;font-size:12px;margin:2px 0 6px}
+.nota{display:inline-block;background:var(--ouro);color:#1b1200;font:15px "Dela Gothic One","Arial Black",sans-serif;padding:4px 9px;border-radius:9px;text-decoration:none}
+.nota.lock{background:#2b2621;color:var(--ouro2);font:700 12px "DM Sans",sans-serif;border:1px solid #4a3f2c}
+.nota.cinza{background:#2b2621;color:#9a8f7d;font:700 12px "DM Sans",sans-serif}
+.ver{display:block;font-size:12px;font-weight:700;margin-top:5px;color:var(--creme)}
+.rev{flex:none;width:140px;scroll-snap-align:start;text-decoration:none}
+.rev img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--linha);display:block}
+.rev span{display:block;font-size:13px;font-weight:700;margin-top:6px;text-align:center}
+.clubebox{display:flex;align-items:center;gap:12px;margin:18px 16px;padding:14px;border-radius:16px;text-decoration:none;
+background:linear-gradient(135deg,#3a2a08,#1c160c);border:1px solid #6b5220}
+.coroa{font-size:30px} .clubebox b{display:block;color:var(--ouro2);font-size:16px} .clubebox small{display:block;color:#c9bfae;font-size:13px}
+.busca{display:block;width:calc(100% - 32px);max-width:520px;margin:4px 16px 14px;padding:12px 14px;border-radius:12px;border:1px solid var(--linha);background:#141210;color:#fff;font:inherit}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:0 16px}
 .card{background:var(--card);border:1px solid var(--linha);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .card .capa{position:relative;aspect-ratio:16/10;overflow:hidden;background:#222}
 .card .capa img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
-.semcapa{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;
-font:22px "Dela Gothic One","Arial Black",Impact,sans-serif;color:var(--ouro2);background:linear-gradient(135deg,#2b210d,#121010)}
-.novo{position:absolute;top:12px;left:12px;background:var(--ouro);color:#1b1200;font:12px "Dela Gothic One","Arial Black",Impact,sans-serif;padding:6px 10px;border-radius:8px}
+.play{display:block;height:100%;position:relative}
+.tri{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;
+display:flex;align-items:center;justify-content:center;font-size:18px;border:2px solid rgba(255,255,255,.8)}
+.semcapa{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;
+font:20px "Dela Gothic One","Arial Black",sans-serif;color:var(--ouro2);background:linear-gradient(135deg,#2b210d,#121010)}
+.novo{position:absolute;top:12px;left:12px;background:var(--ouro);color:#1b1200;font:12px "Dela Gothic One","Arial Black",sans-serif;padding:6px 10px;border-radius:8px}
 .corpo{padding:14px 14px 10px}
-h2{font:400 20px/1.15 "Dela Gothic One","Arial Black",Impact,sans-serif;margin:0 0 4px;color:#fff}
+h3{font:400 20px/1.15 "Dela Gothic One","Arial Black",Impact,sans-serif;margin:0 0 4px;color:#fff}
 .meta{color:#9a8f7d;font-size:13px;margin-bottom:10px}
 .assistir{color:var(--ouro2);text-decoration:none;font-weight:700}
-.prod{display:flex;align-items:center;gap:12px;text-decoration:none;background:#201d1a;border:1px solid #2e2925;
-border-radius:14px;padding:10px 10px 10px 12px;margin:0 0 8px;transition:transform .12s,border-color .12s}
-.prod:hover{transform:translateY(-1px);border-color:var(--ouro)}
+.prod{display:flex;align-items:center;gap:12px;text-decoration:none;background:#201d1a;border:1px solid #2e2925;border-radius:14px;padding:10px 10px 10px 12px;margin:0 0 8px}
 .ic{font-size:24px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:#2b2621;border-radius:10px;flex:none}
-.tx{flex:1;min-width:0} .tx b{display:block;font-size:15px;line-height:1.25}
-.tx small{display:block;color:#a59a88;font-size:12.5px;margin-top:2px}
+.tx{flex:1;min-width:0} .tx b{display:block;font-size:15px;line-height:1.25} .tx small{display:block;color:#a59a88;font-size:12.5px;margin-top:2px}
 .bt{flex:none;background:var(--ouro);color:#1b1200;font-weight:700;font-size:13px;padding:8px 11px;border-radius:10px}
-@media(min-width:760px){
- .destaque{grid-column:1/-1;flex-direction:row}
- .destaque .capa{aspect-ratio:auto;width:42%;min-height:340px}
- .destaque .corpo{flex:1;padding:22px} .destaque h2{font-size:30px}
-}
-.vazio{text-align:center;color:#b5aa97;padding:40px 0}
-footer{color:#80776a;font-size:12px;text-align:center;margin:30px 16px 24px}
+@media(min-width:760px){.destaque{grid-column:1/-1;flex-direction:row}.destaque .capa{aspect-ratio:auto;width:42%;min-height:340px}
+.destaque .corpo{flex:1;padding:22px}.destaque h3{font-size:30px}}
+.vazio{text-align:center;color:#b5aa97;padding:30px 0}
+footer{color:#80776a;font-size:12px;text-align:center;margin:24px 16px}
 </style></head><body>
-<header class="topo"><div class="marca">REBOOT NERD</div>
-<h1>O que <em>ver, ler</em> e colecionar</h1>
-<p class="sub">Os livros, filmes e colecionáveis dos vídeos, com o link direto da loja. O mais novo fica em cima.</p>
-<nav class="acoes"><a class="clube" href="https://www.instagram.com/rebootnerd" target="_blank" rel="noopener">👑 Clube: Parte 2 + aula de roteiro</a><a href="https://www.instagram.com/rebootnerd" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@rebootnerd" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@rebootnerd" target="_blank" rel="noopener">YouTube</a></nav>
+<header class="topo"><div class="marca D">REBOOT NERD</div>
+<h1 class="D">O que <em>ver, ler</em> e colecionar</h1>
+<p class="sub">Estreias da semana, meus reviews e os livros, filmes e colecionáveis dos vídeos.</p>
+<nav class="acoes"><a href="https://www.instagram.com/rebootnerd" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@rebootnerd" rel="noopener">TikTok</a><a href="https://www.youtube.com/@rebootnerd_" rel="noopener">YouTube</a></nav>
 </header>
-<main>
-
-<div class="grade"></div><p class="vazio">Os produtos do próximo vídeo aparecem aqui. 🍿</p>
-</main>
+<main><a class="clubebox" href="https://www.instagram.com/rebootnerd"><span class="coroa">👑</span><span><b>Clube Reboot Nerd</b><small>Parte 2 dos vídeos, reviews 1 dia antes e o "Vale ver?" toda segunda. Toque em ASSINAR no perfil.</small></span><span class="bt">Assinar ›</span></a><section class="faixa"><h2>🎬 Dos vídeos <small>o que ver, ler e colecionar</small></h2><input class="busca" type="search" placeholder="Buscar filme…" oninput="filtrar(this.value)"><div class="grade"><article class="card destaque" data-busca="&quot;não farás máquina à semelhança humana&quot;"><div class="capa"><a href="https://youtube.com/shorts/sUFyyKjyo-I" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/nao-faras-maquina-a-semelhanca-humana.jpg?v=202612022233" alt="&quot;Não farás máquina à semelhança humana&quot;" loading="lazy"><span class="tri">▶</span></a><span class="novo">NOVO</span></div><div class="corpo"><h3>&quot;Não farás máquina à semelhança humana&quot;</h3><div class="meta">01/12/2026 · <a class="assistir" href="https://youtube.com/shorts/sUFyyKjyo-I">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="tudo pode ser visto"><div class="capa"><a href="https://youtube.com/shorts/1hsjs9gbkGI" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/tudo-pode-ser-visto.jpg?v=202612022233" alt="Tudo Pode Ser Visto" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Tudo Pode Ser Visto</h3><div class="meta">26/11/2026 · <a class="assistir" href="https://youtube.com/shorts/1hsjs9gbkGI">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="o luto do amar"><div class="capa"><a href="https://youtube.com/shorts/FPorCnW1wSY" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/o-luto-do-amar.jpg?v=202612022233" alt="O luto do Amar" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>O luto do Amar</h3><div class="meta">22/11/2026 · <a class="assistir" href="https://youtube.com/shorts/FPorCnW1wSY">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="obsessão"><div class="capa"><a href="https://youtube.com/shorts/S55lBGHQ3lo" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/obsessao.jpg?v=202612022233" alt="Obsessão" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Obsessão</h3><div class="meta">14/11/2026 · <a class="assistir" href="https://youtube.com/shorts/S55lBGHQ3lo">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="kung fu panda 2"><div class="capa"><a href="https://youtube.com/shorts/vUKZ0_FJI2s" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/kung-fu-panda-2.jpg?v=202612022233" alt="Kung Fu Panda 2" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Kung Fu Panda 2</h3><div class="meta">13/11/2026 · <a class="assistir" href="https://youtube.com/shorts/vUKZ0_FJI2s">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="a sombra e a escuridão"><div class="capa"><a href="https://youtube.com/shorts/ryuf0Eb8rIA" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/a-sombra-e-a-escuridao.jpg?v=202612022233" alt="A Sombra e A Escuridão" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>A Sombra e A Escuridão</h3><div class="meta">13/11/2026 · <a class="assistir" href="https://youtube.com/shorts/ryuf0Eb8rIA">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="batman vs superman"><div class="capa"><a href="https://youtube.com/shorts/DTK7U-9_DTI" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/batman-vs-superman.jpg?v=202612022233" alt="Batman vs Superman" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Batman vs Superman</h3><div class="meta">12/11/2026 · <a class="assistir" href="https://youtube.com/shorts/DTK7U-9_DTI">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="godzilla minus zero"><div class="capa"><a href="https://youtube.com/shorts/GhWo8nAMnCg" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/godzilla-minus-zero.jpg?v=202612022233" alt="Godzilla Minus Zero" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Godzilla Minus Zero</h3><div class="meta">10/11/2026 · <a class="assistir" href="https://youtube.com/shorts/GhWo8nAMnCg">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="os suspeitos"><div class="capa"><a href="https://youtube.com/shorts/eiKEaP4XBos" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/os-suspeitos.jpg?v=202612022233" alt="Os Suspeitos" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Os Suspeitos</h3><div class="meta">06/11/2026 · <a class="assistir" href="https://youtube.com/shorts/eiKEaP4XBos">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="corte - trovão tropical"><div class="capa"><a href="https://youtube.com/shorts/y3G90U8zrIk" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/corte-trovao-tropical.jpg?v=202612022233" alt="Corte - Trovão Tropical" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Corte - Trovão Tropical</h3><div class="meta">01/11/2026 · <a class="assistir" href="https://youtube.com/shorts/y3G90U8zrIk">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="dias melhores"><div class="capa"><a href="https://youtube.com/shorts/kNmq_10xZh4" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/dias-melhores.jpg?v=202612022233" alt="Dias Melhores" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>Dias Melhores</h3><div class="meta">30/10/2026 · <a class="assistir" href="https://youtube.com/shorts/kNmq_10xZh4">▶ Assistir o vídeo</a></div></div></article><article class="card" data-busca="o homem sem medo"><div class="capa"><a href="https://youtube.com/shorts/MyYH67njfVY" class="play" aria-label="Assistir"><img src="https://rebootnerd.github.io/capas/o-homem-sem-medo.jpg?v=202612022233" alt="O Homem Sem Medo" loading="lazy"><span class="tri">▶</span></a></div><div class="corpo"><h3>O Homem Sem Medo</h3><div class="meta">20/10/2026 · <a class="assistir" href="https://youtube.com/shorts/MyYH67njfVY">▶ Assistir o vídeo</a></div></div></article></div></section></main>
 <footer>Links de afiliado: como Associado da Amazon (e das outras lojas), recebo por compras qualificadas,
 sem custo a mais para você.<br>Atualizado em 02/12/2026.</footer>
 <script>function filtrar(q){q=q.toLowerCase().trim();document.querySelectorAll('.card').forEach(function(c){
