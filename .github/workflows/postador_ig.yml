@@ -1,0 +1,37 @@
+# (04/12) Postador do Instagram do @rebootnerd: publica na hora marcada o que o monitor deixou na fila.
+# Instalado pelo Instalar_Postador_GitHub.bat. Para desligar: Actions > Postador Instagram > ... > Disable workflow.
+name: Postador Instagram
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: postador-instagram
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: _postador
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests pynacl
+      - run: python _postador/postar.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GRAPH_VERSION: ${{ secrets.GRAPH_VERSION }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          FILA_CHAVE: ${{ secrets.FILA_CHAVE }}
