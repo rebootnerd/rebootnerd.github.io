@@ -1,1 +1,14 @@
-{"itens": {}}
+{
+ "itens": {
+  "story-1400940": {
+   "tipo": "story",
+   "ts": 1796743800,
+   "estado": "aguardando",
+   "dados": "wepUsnW/U3enkDw4w5xDQPQxWyuExRndaM+0RRsimTS4hnpkx+O7P0CH34Ijf5qBHgmUJtWNmq0UPvTuFmq87zbabZddX+7A2O0ceUQ6NnY+7k6lhC9pLgFioCwK9olzQV8tt+Gp+DSvth6EOgmr80IaojiJ3D18FP+QDpxoXx0=",
+   "versao": "1796653817",
+   "tentativas": 0,
+   "detalhe": "",
+   "atualizado": 1796654105
+  }
+ }
+}
