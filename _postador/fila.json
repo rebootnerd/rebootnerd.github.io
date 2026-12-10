@@ -19,6 +19,16 @@
    "tentativas": 0,
    "detalhe": "só aluguel: espera chegar numa assinatura",
    "atualizado": 1796657912
+  },
+  "story-950028": {
+   "tipo": "story",
+   "ts": 1797003000,
+   "estado": "aguardando",
+   "dados": "AKfCFp9u7mJuQRYhoT9JN8FUvDEvCcU8xdHd5hQ5hVMsRX3BIp88fowUe9x/ufzqHrBgAZdL5uxaCGsRolpGQpxWUL1/byzuqjRC+HYl6udN2C6FPbUhFqUwO0xL6EJuqGjrky2LurXTX1dRSHUjxYm/SzTHNO27Rbku8Q==",
+   "versao": "1796912651",
+   "tentativas": 0,
+   "detalhe": "",
+   "atualizado": 1796912809
   }
  }
 }
