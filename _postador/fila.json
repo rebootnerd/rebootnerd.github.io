@@ -23,12 +23,12 @@
   "story-950028": {
    "tipo": "story",
    "ts": 1797015600,
-   "estado": "aguardando",
+   "estado": "cancelado",
    "dados": "nfhvWZdz3MmnJB3oKMEeietJ4hQVl+yt/eujrs+KvnLlCRHjE+TNuAlDADeUefXnRpsCW3PnvQA0nvJINkXPbVBAX2/sxJmmtUQky7zbWPlpBjCUXgWZOPYYdjOrAZg/IOOcRgGgntkmCAYvls7Pmtq5k8PdoPDbalPLng==",
    "versao": "1796912651",
    "tentativas": 0,
-   "detalhe": "",
-   "atualizado": 1797012597
+   "detalhe": "o PC postou (o GitHub não publicou em 20 min)",
+   "atualizado": 1797016849
   },
   "story-1515392": {
    "tipo": "story",
