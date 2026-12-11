@@ -33,12 +33,12 @@
   "story-1515392": {
    "tipo": "story",
    "ts": 1797015600,
-   "estado": "aguardando",
+   "estado": "cancelado",
    "dados": "ctgMEE9KI+gNx1n8MhpKyDUGyGboP2WR7tITpW8rRslONP/yvEr3mUPas6GVmddJNS+E1BgpVNhRywg/I9b5b456st17v5XQ1l8z7SJXikXROlN+FymEsQ5BuHb+rkJ9WayX90Z0R1thEMXZKreN4DrilyCS9RS0HvJD",
    "versao": "1796912651",
    "tentativas": 0,
-   "detalhe": "",
-   "atualizado": 1797012603
+   "detalhe": "o PC postou (o GitHub não publicou em 20 min)",
+   "atualizado": 1797016858
   },
   "reel-94823e21b2f5": {
    "tipo": "reel",
