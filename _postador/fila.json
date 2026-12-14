@@ -53,13 +53,16 @@
   "story-1275779": {
    "tipo": "story",
    "ts": 1797274800,
-   "estado": "aguardando",
+   "estado": "postado",
    "dados": "YGwoHScFGN30HYdtVICZbuc2lwuLP1KmZaK6i4Lu64qN7LLMEzIkTVVb5APCdSGt5QFh0ehHWH0k1GghcMY9NEITEW7ZW3GhqcNrNkmg8ubRyt03/SZMrGvZTrSpN9YbOv3PCjYInHbIEPFZxqALh4ItLFBiuzss",
    "versao": "1797217269",
    "tentativas": 0,
    "detalhe": "",
-   "atualizado": 1797288891,
-   "container": "18609116782064749"
+   "atualizado": 1797288896,
+   "container": "18609116782064749",
+   "media_id": "18112752245362917",
+   "link": "https://www.instagram.com/stories/rebootnerd/4052275357193626733",
+   "postado_em": 1797288896
   },
   "story-913290": {
    "tipo": "story",
