@@ -1,25 +1,5 @@
 {
  "itens": {
-  "story-1400940": {
-   "tipo": "story",
-   "ts": 1796743800,
-   "estado": "cancelado",
-   "dados": "09X1TL3XQ+k2OmaGAcXqoWw2WI8916Lb4y1dIPYRgjf61XtwT+kOvx5UXIZ8i8KS4yLe9E94b1RXreXYPC6n2HNaIsfk/F0CZZCU/Cttd6GPEvAVmSeZgmzBf5K+avyxzzr3dSUmFoyU596wWheBYeB7U8PWVUc1E8x0/Vapa5A=",
-   "versao": "1796653817",
-   "tentativas": 0,
-   "detalhe": "só aluguel: espera chegar numa assinatura",
-   "atualizado": 1796657907
-  },
-  "story-1437511": {
-   "tipo": "story",
-   "ts": 1796743800,
-   "estado": "cancelado",
-   "dados": "UjEZU7W2Oe7yJZZjCTl29iViQqgYIExpsJWOMpIH7pYuw4PDhAdCCGBxEI2AplaYfy4lOee7MQwSHIHrcmvm9GhSRwBAad1jR0dYuF77GY15uMr0Q84hepckTVxm5ygR+mqHddKQhqiqDpYNOw5M5eCcgpEr5J6Yo8/9tmTF60ROY9tM4y8z",
-   "versao": "1796653818",
-   "tentativas": 0,
-   "detalhe": "só aluguel: espera chegar numa assinatura",
-   "atualizado": 1796657912
-  },
   "story-950028": {
    "tipo": "story",
    "ts": 1797015600,
