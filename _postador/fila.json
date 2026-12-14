@@ -49,6 +49,16 @@
    "tentativas": 0,
    "detalhe": "o PC está ligado e publica na hora",
    "atualizado": 1796942547
+  },
+  "story-1275779": {
+   "tipo": "story",
+   "ts": 1797274800,
+   "estado": "aguardando",
+   "dados": "YGwoHScFGN30HYdtVICZbuc2lwuLP1KmZaK6i4Lu64qN7LLMEzIkTVVb5APCdSGt5QFh0ehHWH0k1GghcMY9NEITEW7ZW3GhqcNrNkmg8ubRyt03/SZMrGvZTrSpN9YbOv3PCjYInHbIEPFZxqALh4ItLFBiuzss",
+   "versao": "1797217269",
+   "tentativas": 0,
+   "detalhe": "",
+   "atualizado": 1797217535
   }
  }
 }
