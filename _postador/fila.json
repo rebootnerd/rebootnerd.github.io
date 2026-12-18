@@ -1,25 +1,5 @@
 {
  "itens": {
-  "story-950028": {
-   "tipo": "story",
-   "ts": 1797015600,
-   "estado": "cancelado",
-   "dados": "nfhvWZdz3MmnJB3oKMEeietJ4hQVl+yt/eujrs+KvnLlCRHjE+TNuAlDADeUefXnRpsCW3PnvQA0nvJINkXPbVBAX2/sxJmmtUQky7zbWPlpBjCUXgWZOPYYdjOrAZg/IOOcRgGgntkmCAYvls7Pmtq5k8PdoPDbalPLng==",
-   "versao": "1796912651",
-   "tentativas": 0,
-   "detalhe": "o PC postou (o GitHub não publicou em 20 min)",
-   "atualizado": 1797016849
-  },
-  "story-1515392": {
-   "tipo": "story",
-   "ts": 1797015600,
-   "estado": "cancelado",
-   "dados": "ctgMEE9KI+gNx1n8MhpKyDUGyGboP2WR7tITpW8rRslONP/yvEr3mUPas6GVmddJNS+E1BgpVNhRywg/I9b5b456st17v5XQ1l8z7SJXikXROlN+FymEsQ5BuHb+rkJ9WayX90Z0R1thEMXZKreN4DrilyCS9RS0HvJD",
-   "versao": "1796912651",
-   "tentativas": 0,
-   "detalhe": "o PC postou (o GitHub não publicou em 20 min)",
-   "atualizado": 1797016858
-  },
   "story-1275779": {
    "tipo": "story",
    "ts": 1797274800,
