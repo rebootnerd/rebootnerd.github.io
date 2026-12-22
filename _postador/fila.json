@@ -83,12 +83,12 @@
   "story-1881058": {
    "tipo": "story",
    "ts": 1797966000,
-   "estado": "aguardando",
+   "estado": "cancelado",
    "dados": "qy+5cyH9gZkdrNj1s7G0QN2wzOH+9PTatu5tMpg3AdsV6WdmlN8VjIFiq/l0tjlJCBgssmB20hnqu8iPmM7khRcHDJjURjsTo8hAM9JK475s+NErY6EX8lybDVUaGeb30ZMHPxB0R2M9JZf6yKj03U/4BAAz6wM+",
    "versao": "1797872999",
    "tentativas": 0,
-   "detalhe": "",
-   "atualizado": 1797887836
+   "detalhe": "o PC estava ligado na hora e postou",
+   "atualizado": 1797973378
   }
  }
 }
