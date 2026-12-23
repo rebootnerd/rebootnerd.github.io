@@ -1,25 +1,5 @@
 {
  "itens": {
-  "story-1817963": {
-   "tipo": "story",
-   "ts": 1797447600,
-   "estado": "cancelado",
-   "dados": "El0DEYjY5NT5gYm4N9gk0oyszdd7sE/qukHSqVsUejXOp/RMl9s2DQMjtx5lekeBuAQOQW3voDYi/7+FRVqgsviwnZ/IBo/CBSjclXn+0YbsC6KvqJ8DoTZkRCNZGoKG0ReBhHiiDj5DODm/tZGk/LsayUKkhh9ZFC2alA==",
-   "versao": "1797369650",
-   "tentativas": 0,
-   "detalhe": "o PC estava ligado na hora e postou",
-   "atualizado": 1797447733
-  },
-  "story-1361509": {
-   "tipo": "story",
-   "ts": 1797447600,
-   "estado": "cancelado",
-   "dados": "fniT3kwQIgNGGlHYt21lz7CA+3VrQLoTQiuOUIBKaRricF4KfGO0hgta9xlTs9j/0K4M+oTUGvBUeTFG3lZ+BzFPIBtHXEQ4gPupw++v58yACfd+biRA44AxLw1TshedYTNboICO9rbz8QgZQJ4ZJMCjLVB65ZhAValqHk56stc=",
-   "versao": "1797342702",
-   "tentativas": 0,
-   "detalhe": "o PC estava ligado na hora e postou",
-   "atualizado": 1797447736
-  },
   "reel-28b52d94d5b4": {
    "tipo": "reel",
    "ts": 1797546300,
