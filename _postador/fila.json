@@ -3,13 +3,16 @@
   "story-1300926": {
    "tipo": "story",
    "ts": 1798743600,
-   "estado": "aguardando",
+   "estado": "postado",
    "dados": "N7cJWXMj3lhmWxTX9CByn0hEYrGsPrI5B0lWypeIV2akpK1ll6DFxdRSnGtiEA8nE0V2/mlQxZq47+AOdc58mZrDWS7D+ssZMi+uMBw5tNt5l/zI2/e1mKRGXFEv2UWDhj89XRLJxFC2J+IMxawLUBSY+KJrrCtw+cMRkxqxLwZfTBUB//rr2Hc=",
    "versao": "1798642545",
    "tentativas": 0,
    "detalhe": "",
-   "atualizado": 1798759989,
-   "container": "18614731000064749"
+   "atualizado": 1798759995,
+   "container": "18614731000064749",
+   "media_id": "17994438926877399",
+   "link": "https://www.instagram.com/stories/rebootnerd/4064615824236698841",
+   "postado_em": 1798759995
   }
  }
 }
